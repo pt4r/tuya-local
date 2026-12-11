@@ -598,6 +598,7 @@
 - Meaco DD8L Pro dehumidifier
 - MeacoDry Arete Two 10L dehumidifier
 - Morris MDB-12160HIW dehumidifier
+- Morris STEALTH MDP-xx60xINV dehumidifier
 - NWT WDH-02EM and WDH-10EN dehumidifiers
 - Point PODH20 dehumidifier
 - Pro Breeze 30L, D-23, D-18W dehumidifiers
